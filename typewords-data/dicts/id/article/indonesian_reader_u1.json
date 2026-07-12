@@ -1,0 +1,2010 @@
+{
+  "id": "indonesian_reader_u1",
+  "name": "印尼语阅读（第一单元）",
+  "description": "源自 wikibooks.cn 华夏公益教科书「印尼语阅读」，共10课分级课文。每课含核心词汇（10个）、例句和中英对照翻译，适合零基础到初级学习者系统学习印尼语。",
+  "url": "indonesian_reader_u1.json",
+  "length": 10,
+  "category": "印尼语",
+  "tags": [
+    "印尼语",
+    "分级阅读",
+    "入门",
+    "wikibooks"
+  ],
+  "translateLanguage": "zh-CN",
+  "language": "id",
+  "articles": [
+    {
+      "id": 1,
+      "title": "Perkenalan dan Sapaan",
+      "titleTranslate": "问候与介绍",
+      "text": "Saya bisa berbicara bahasa Inggris.\nApakah anda bisa berbahasa Indonesia?\nMaaf, saya tidak bisa bahasa Inggris.\nBisakah anda berbicara bahasa Indonesia?\nMaafkan saya. Saya tidak bisa.\nYa, saya bisa berbicara bahasa Indonesia.\nSaya tidak bisa berbicara.\nApa anda tidak bisa bicara bahasa Inggris?",
+      "textTranslate": "我会说英语。\n你会说印尼语吗？\n对不起，我不会说英语。\n你会说印尼语吗？\n对不起，我不会。\n是的，我会说印尼语。\n我不会说话。\n你不会说英语吗？",
+      "newWords": [
+        {
+          "word": "Anda",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "您（正式）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "Anda",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "apa",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "什么？如果；是否。用于句首引入一般疑问句"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "apa",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "bahasa",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "语言"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "bahasa",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "bicara",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "说话；谈话"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "bicara",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "bisa",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "能；可以；会"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "bisa",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "Inggris",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "英国；英语"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "Inggris",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "maaf",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "请原谅；对不起"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "maaf",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "saya",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "我"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "saya",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "tidak",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "不；没有"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "tidak",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "ya",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "是（正确形式，源自 KBBI \"Iya\"）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "ya",
+            "rels": []
+          },
+          "etymology": []
+        }
+      ],
+      "audioSrc": "",
+      "audioFileId": "",
+      "lrcPosition": [],
+      "questions": []
+    },
+    {
+      "id": 2,
+      "title": "Asal Usul",
+      "titleTranslate": "来自哪里",
+      "text": "Anda orang Indonesia?\nAnda mengerti bahasa Inggris?\nAnda tahu saya orang Indonesia?\nSaya mengerti sedikit bahasa Inggris.\nDari mana anda?\nOrang jarang tahu saya dari Inggris.\nSaya tahu anda mengerti bahasa Indonesia.",
+      "textTranslate": "你是印尼人吗？\n你懂英语吗？\n你知道我是印尼人吗？\n我懂一点英语。\n你从哪里来？\n很少有人知道我来自英国。\n我知道你懂印尼语。",
+      "newWords": [
+        {
+          "word": "dari",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "来自；从"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "dari",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "halo",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "您好（非正式问候）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "halo",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "mana",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "哪里；哪个；什么"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "mana",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "mengerti",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "理解；懂"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "erti",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "orang",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "人"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "orang",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "pagi",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "上午；早晨"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "pagi",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "sedikit",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "少量；一些；一点"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "sedikit",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "selamat",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "祝贺；安全（用于问候词前缀）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "selamat",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "sore",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "下午（约15-18时）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "sore",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "tahu",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "知道；理解"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "tahu",
+            "rels": []
+          },
+          "etymology": []
+        }
+      ],
+      "audioSrc": "",
+      "audioFileId": "",
+      "lrcPosition": [],
+      "questions": []
+    },
+    {
+      "id": 3,
+      "title": "Sapaan dan Waktu",
+      "titleTranslate": "问候与时间",
+      "text": "Di mana anda bermalam malam ini?\nDari mana anda?\nSaya akan bermalam di London malam ini.\nApakah anda menerima pesan saya?\nHalo, apa kabar? Saya baik-baik saja di New York.\nTerima kasih. Sampai jumpa malam ini.\nDari pagi sampai malam, saya bertemu dengan banyak orang.\nAda kabar baik?",
+      "textTranslate": "您在哪儿过夜？\n您是从哪里来的？\n今晚我将在伦敦过夜。\n您收到我的消息了吗？\n你好，你好吗？我在纽约很好。\n谢谢。今晚再见。\n从早到晚，我都在和人们见面。\n有什么好消息吗？",
+      "newWords": [
+        {
+          "word": "baik",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "好；良好；好地"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "baik",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "di",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "在；于（介词）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "di",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "jumpa",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "遇见（与）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "jumpa",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "kabar",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "消息；新闻；情况"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "kabar",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "malam",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "晚上；夜晚"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "malam",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "nanti",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "之后；以后；稍后"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "nanti",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "saja",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "仅仅；只是；而已"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "saja",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "sampai",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "到达；直到；到"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "sampai",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "terima",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "接受；接收"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "terima",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "kasih",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "爱；给（用于 terima kasir = 谢谢）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "kasih",
+            "rels": []
+          },
+          "etymology": []
+        }
+      ],
+      "audioSrc": "",
+      "audioFileId": "",
+      "lrcPosition": [],
+      "questions": []
+    },
+    {
+      "id": 4,
+      "title": "Perkenalan Diri",
+      "titleTranslate": "自我介绍",
+      "text": "Saya dari Amerika.\nAnda orang Amerika, bukan?\nSaya belum mahir bahasa Indonesia.\nNama saya Budi.\nDi Indonesia, banyak orang bisa berbahasa Inggris.\nSaya bisa bicara banyak.",
+      "textTranslate": "我来自美国。\n你是美国人，不是吗？\n我还没有精通印尼语。\n我的名字叫布迪。\n在印度尼西亚，许多人能够说英语。\n我会说很多话。",
+      "newWords": [
+        {
+          "word": "ada",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "存在；有"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "ada",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "asal",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "起源；原产地；来自"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "asal",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "akan",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "将要；将（表示将来）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "akan",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "Amerika",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "美国；美洲"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "Amerika",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "banyak",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "许多；很多"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "banyak",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "belum",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "还没有；尚未"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "belum",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "bukan",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "不是（否定词，用于名词/形容词前）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "bukan",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "nama",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "名字；姓名"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "nama",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "mahir",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "熟练；精通；擅长"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "mahir",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "sudah",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "已经；早已"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "sudah",
+            "rels": []
+          },
+          "etymology": []
+        }
+      ],
+      "audioSrc": "",
+      "audioFileId": "",
+      "lrcPosition": [],
+      "questions": []
+    },
+    {
+      "id": 5,
+      "title": "Keluarga dan Sosial",
+      "titleTranslate": "家庭与社交",
+      "text": "Bapak dan ibu pergi ke Amerika malam ini.\nIbu dan bapak berjabat tangan.\nSaya senang menerima surat anda.\nIbu saya bukan orang Amerika.\nAyah saya belum kenal anda.\nApakah bapak sudah bertemu anda di Amerika?\nApakah anda kenal bapak Budi?\nSaya dan ibu saya akan pergi ke tempat anda.\nSenang kenal anda.",
+      "textTranslate": "爸爸和妈妈今晚去美国。\n妈妈和爸爸握手。\n我很高兴收到您的来信。\n我的母亲不是美国人。\n我的父亲还不认识您。\n布迪先生已经在美国见过您了吗？\n您认识布迪先生吗？\n我和我的母亲将去您那里。\n很高兴认识您。",
+      "newWords": [
+        {
+          "word": "bapak",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "父亲；爸爸；先生（尊称）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "bapak",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "dan",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "和；与；同"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "dan",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "dengan",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "和；跟；用；带着"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "dengan",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "ibu",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "母亲；妈妈；女士（尊称）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "ibu",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "kenal",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "认识；了解；熟悉"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "kenal",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "pergi",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "去；走；离开"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "pergi",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "salam",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "问候；致意；握手"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "salam",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "senang",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "高兴；开心；愉快"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "senang",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "tempat",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "地方；地点；位置"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "tempat",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "ke",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "向；往；到（方向介词）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "ke",
+            "rels": []
+          },
+          "etymology": []
+        }
+      ],
+      "audioSrc": "",
+      "audioFileId": "",
+      "lrcPosition": [],
+      "questions": []
+    },
+    {
+      "id": 6,
+      "title": "Restoran dan Makanan",
+      "titleTranslate": "餐厅与饮食",
+      "text": "Apa yang ingin anda makan?\nSaya mau makan di restoran itu sekarang.",
+      "textTranslate": "你想要吃什么？\n我现在想在那家餐厅吃饭。",
+      "newWords": [
+        {
+          "word": "ingin",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "想要；希望"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "ingin",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "juga",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "也；同样"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "juga",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "kapan",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "什么时候；何时"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "kapan",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "makan",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "吃；吃饭"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "makan",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "mau",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "想要；要；愿意"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "mau",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "minum",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "喝；饮用"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "minum",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "restoran",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "餐厅；餐馆"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "restoran",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "sekarang",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "现在；如今"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "sekarang",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "silahkan",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "请（邀请用语）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "silahkan",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "suatu",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "某一；某个"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "suatu",
+            "rels": []
+          },
+          "etymology": []
+        }
+      ],
+      "audioSrc": "",
+      "audioFileId": "",
+      "lrcPosition": [],
+      "questions": []
+    },
+    {
+      "id": 7,
+      "title": "Buah dan Minuman",
+      "titleTranslate": "水果与饮料",
+      "text": "Air ini kotor.\nMinum kopi di siang hari.\nMakan apel itu.\nJus jeruk enak sekali.",
+      "textTranslate": "这水脏了。\n中午喝咖啡。\n吃那个苹果。\n橙汁非常好喝。",
+      "newWords": [
+        {
+          "word": "air",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "水"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "air",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "apel",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "苹果"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "apel",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "buah",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "水果；果实"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "buah",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "ini",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "这；这个"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "ini",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "itu",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "那；那个"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "itu",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "jeruk",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "橙子；柑橘"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "jeruk",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "jus",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "果汁；饮料"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "jus",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "kopi",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "咖啡"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "kopi",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "putih",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "白色；白的"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "putih",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "siang",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "中午；白天"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "siang",
+            "rels": []
+          },
+          "etymology": []
+        }
+      ],
+      "audioSrc": "",
+      "audioFileId": "",
+      "lrcPosition": [],
+      "questions": []
+    },
+    {
+      "id": 8,
+      "title": "Belanja dan Perjalanan",
+      "titleTranslate": "购物与出行",
+      "text": "Aku ingin membeli gelas itu.\nKita akan sampai di hotel sebentar lagi.\nTolong tunggu saya di hotel.",
+      "textTranslate": "我想要买那个玻璃杯。\n我们很快就会到达酒店。\n请在酒店等我。",
+      "newWords": [
+        {
+          "word": "beli",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "买；购买"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "beli",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "gelas",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "玻璃杯；杯子"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "gelas",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "hotel",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "酒店；旅馆"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "hotel",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "lagi",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "又；再；还"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "lagi",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "sebentar",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "一会儿；片刻；短暂"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "sebentar",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "siapa",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "谁"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "siapa",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "tapi",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "但是；可是"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "tapi",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "tolong",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "请帮忙；帮忙"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "tolong",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "tunggu",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "等待；等"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "tunggu",
+            "rels": []
+          },
+          "etymology": []
+        }
+      ],
+      "audioSrc": "",
+      "audioFileId": "",
+      "lrcPosition": [],
+      "questions": []
+    },
+    {
+      "id": 9,
+      "title": "Angka",
+      "titleTranslate": "数字",
+      "text": "Berapa harganya?\nSatu, dua, tiga, empat, lima.\nEnam, tujuh, delapan, sembilan, sepuluh.",
+      "textTranslate": "多少钱？\n一、二、三、四、五。\n六、七、八、九、十。",
+      "newWords": [
+        {
+          "word": "satu",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "一（1）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "satu",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "dua",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "二（2）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "dua",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "tiga",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "三（3）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "tiga",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "empat",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "四（4）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "empat",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "lima",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "五（5）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "lima",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "enam",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "六（6）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "enam",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "tujuh",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "七（7）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "tujuh",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "delapan",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "八（8）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "delapan",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "sembilan",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "九（9）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "sembilan",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "sepuluh",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "十（10）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "sepuluh",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "berapa",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "多少；几个"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "berapa",
+            "rels": []
+          },
+          "etymology": []
+        }
+      ],
+      "audioSrc": "",
+      "audioFileId": "",
+      "lrcPosition": [],
+      "questions": []
+    },
+    {
+      "id": 10,
+      "title": "Waktu",
+      "titleTranslate": "时间表达",
+      "text": "Sampai jumpa besok.\nJam berapa sekarang?\nPukul sepuluh pagi.",
+      "textTranslate": "明天见。\n现在几点了？\n上午十点。",
+      "newWords": [
+        {
+          "word": "besok",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "明天"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "besok",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "jam",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "小时；钟点；钟"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "jam",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "pukul",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "……点钟（时间量词）"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "pukul",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "hari",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "天；日；白天"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "hari",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "pagi",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "早晨；上午"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "pagi",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "malam",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "夜晚；晚上"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "malam",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "siang",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "中午"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "siang",
+            "rels": []
+          },
+          "etymology": []
+        },
+        {
+          "word": "sore",
+          "phonetic0": "",
+          "phonetic1": "",
+          "trans": [
+            {
+              "pos": "",
+              "cn": "下午"
+            }
+          ],
+          "sentences": [],
+          "phrases": [],
+          "synos": [],
+          "relWords": {
+            "root": "sore",
+            "rels": []
+          },
+          "etymology": []
+        }
+      ],
+      "audioSrc": "",
+      "audioFileId": "",
+      "lrcPosition": [],
+      "questions": []
+    }
+  ]
+}
