@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "indonesian_reader_u1",
+    "name": "印尼语阅读（第一单元）",
+    "description": "源自 wikibooks.cn 公益教科书，10课分级课文（问候介绍/来自哪里/问候时间/自我介绍/家庭社交/餐厅饮食/水果饮料/购物出行/数字/时间表达）",
+    "category": "印尼语",
+    "tags": [
+      "印尼语",
+      "分级阅读",
+      "入门"
+    ],
+    "url": "indonesian_reader_u1.json",
+    "length": 10,
+    "translateLanguage": "zh-CN",
+    "language": "id",
+    "type": "article",
+    "version": 1,
+    "enName": "indonesian_reader_u1"
+  }
+]
