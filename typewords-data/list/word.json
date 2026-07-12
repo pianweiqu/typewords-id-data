@@ -1,0 +1,19 @@
+[
+  {
+    "id": "id-basic",
+    "name": "印尼语基础词库",
+    "description": "面向中文母语者的印尼语常用词（基于公开词频表）",
+    "url": "basic.json",
+    "length": 177,
+    "category": "基础",
+    "tags": [
+      "印尼语",
+      "基础",
+      "常用"
+    ],
+    "translateLanguage": "zh-CN",
+    "type": "word",
+    "language": "id",
+    "version": 1
+  }
+]

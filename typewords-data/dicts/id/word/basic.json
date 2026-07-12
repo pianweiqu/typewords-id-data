@@ -1,0 +1,4250 @@
+[
+  {
+    "word": "aku",
+    "phonetic0": "a-ku",
+    "phonetic1": "a-ku",
+    "trans": [
+      {
+        "pos": "pron",
+        "cn": "我（非正式）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Aku makan nasi.",
+        "cn": "我吃米饭。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "saya",
+    "phonetic0": "sa-ya",
+    "phonetic1": "sa-ya",
+    "trans": [
+      {
+        "pos": "pron",
+        "cn": "我（正式/礼貌）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya dari Indonesia.",
+        "cn": "我来自印尼。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "kamu",
+    "phonetic0": "ka-mu",
+    "phonetic1": "ka-mu",
+    "trans": [
+      {
+        "pos": "pron",
+        "cn": "你"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Kamu siapa?",
+        "cn": "你是谁？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "dia",
+    "phonetic0": "di-a",
+    "phonetic1": "di-a",
+    "trans": [
+      {
+        "pos": "pron",
+        "cn": "他；她"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Dia pergi ke sekolah.",
+        "cn": "他去学校了。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "kita",
+    "phonetic0": "ki-ta",
+    "phonetic1": "ki-ta",
+    "trans": [
+      {
+        "pos": "pron",
+        "cn": "我们（包含你）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Kita pergi bersama.",
+        "cn": "我们一起去。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "kami",
+    "phonetic0": "ka-mi",
+    "phonetic1": "ka-mi",
+    "trans": [
+      {
+        "pos": "pron",
+        "cn": "我们（不含你）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Kami sudah makan.",
+        "cn": "我们已经吃了。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "mereka",
+    "phonetic0": "me-re-ka",
+    "phonetic1": "me-re-ka",
+    "trans": [
+      {
+        "pos": "pron",
+        "cn": "他们；她们"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Mereka teman saya.",
+        "cn": "他们是我的朋友。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "apa",
+    "phonetic0": "a-pa",
+    "phonetic1": "a-pa",
+    "trans": [
+      {
+        "pos": "pron",
+        "cn": "什么"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Apa nama kamu?",
+        "cn": "你叫什么名字？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "siapa",
+    "phonetic0": "si-a-pa",
+    "phonetic1": "si-a-pa",
+    "trans": [
+      {
+        "pos": "pron",
+        "cn": "谁"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Siapa itu?",
+        "cn": "那是谁？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "di mana",
+    "phonetic0": "di ma-na",
+    "phonetic1": "di ma-na",
+    "trans": [
+      {
+        "pos": "adv",
+        "cn": "在哪里"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Rumah di mana?",
+        "cn": "家在哪里？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "ini",
+    "phonetic0": "i-ni",
+    "phonetic1": "i-ni",
+    "trans": [
+      {
+        "pos": "det",
+        "cn": "这；这个"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Ini buku saya.",
+        "cn": "这是我的书。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "itu",
+    "phonetic0": "i-tu",
+    "phonetic1": "i-tu",
+    "trans": [
+      {
+        "pos": "det",
+        "cn": "那；那个"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Itu mobil baru.",
+        "cn": "那是辆新车。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "yang",
+    "phonetic0": "yang",
+    "phonetic1": "yang",
+    "trans": [
+      {
+        "pos": "part",
+        "cn": "的；哪个（关系词）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Buku yang bagus.",
+        "cn": "好看的书。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "tidak",
+    "phonetic0": "ti-dak",
+    "phonetic1": "ti-dak",
+    "trans": [
+      {
+        "pos": "adv",
+        "cn": "不；没"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya tidak tahu.",
+        "cn": "我不知道。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "bukan",
+    "phonetic0": "bu-kan",
+    "phonetic1": "bu-kan",
+    "trans": [
+      {
+        "pos": "adv",
+        "cn": "不是"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Ini bukan buku.",
+        "cn": "这不是书。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "ya",
+    "phonetic0": "ya",
+    "phonetic1": "ya",
+    "trans": [
+      {
+        "pos": "adv",
+        "cn": "是；对"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Ya, benar.",
+        "cn": "是的，对。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "dan",
+    "phonetic0": "dan",
+    "phonetic1": "dan",
+    "trans": [
+      {
+        "pos": "conj",
+        "cn": "和；与"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya dan kamu.",
+        "cn": "你和我。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "dengan",
+    "phonetic0": "deng-an",
+    "phonetic1": "deng-an",
+    "trans": [
+      {
+        "pos": "prep",
+        "cn": "和…一起；用"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya makan dengan teman.",
+        "cn": "我和朋友吃饭。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "dari",
+    "phonetic0": "da-ri",
+    "phonetic1": "da-ri",
+    "trans": [
+      {
+        "pos": "prep",
+        "cn": "从；由"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya dari Jakarta.",
+        "cn": "我来自雅加达。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "ke",
+    "phonetic0": "ke",
+    "phonetic1": "ke",
+    "trans": [
+      {
+        "pos": "prep",
+        "cn": "向；到"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Pergi ke kota.",
+        "cn": "去城里。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "di",
+    "phonetic0": "di",
+    "phonetic1": "di",
+    "trans": [
+      {
+        "pos": "prep",
+        "cn": "在（地点）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Dia di rumah.",
+        "cn": "他在家。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "untuk",
+    "phonetic0": "un-tuk",
+    "phonetic1": "un-tuk",
+    "trans": [
+      {
+        "pos": "prep",
+        "cn": "为了；给"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Ini untuk kamu.",
+        "cn": "这是给你的。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "pada",
+    "phonetic0": "pa-da",
+    "phonetic1": "pa-da",
+    "trans": [
+      {
+        "pos": "prep",
+        "cn": "在（时间/点）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Pada hari Senin.",
+        "cn": "在星期一。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "sebagai",
+    "phonetic0": "se-ba-gai",
+    "phonetic1": "se-ba-gai",
+    "trans": [
+      {
+        "pos": "prep",
+        "cn": "作为"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Bekerja sebagai guru.",
+        "cn": "作为老师工作。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "atau",
+    "phonetic0": "a-tau",
+    "phonetic1": "a-tau",
+    "trans": [
+      {
+        "pos": "conj",
+        "cn": "或者"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Teh atau kopi?",
+        "cn": "茶还是咖啡？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "tetapi",
+    "phonetic0": "te-ta-pi",
+    "phonetic1": "te-ta-pi",
+    "trans": [
+      {
+        "pos": "conj",
+        "cn": "但是"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Mahal tetapi bagus.",
+        "cn": "贵但好看。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "karena",
+    "phonetic0": "ka-re-na",
+    "phonetic1": "ka-re-na",
+    "trans": [
+      {
+        "pos": "conj",
+        "cn": "因为"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Sakit karena hujan.",
+        "cn": "因为下雨而生病。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "jika",
+    "phonetic0": "ji-ka",
+    "phonetic1": "ji-ka",
+    "trans": [
+      {
+        "pos": "conj",
+        "cn": "如果"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Jika hujan, di rumah.",
+        "cn": "如果下雨，就待在家。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "ada",
+    "phonetic0": "a-da",
+    "phonetic1": "a-da",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "有；存在"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Ada air di sini.",
+        "cn": "这里有水。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "menjadi",
+    "phonetic0": "men-ja-di",
+    "phonetic1": "men-ja-di",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "成为；变成"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Dia menjadi dokter.",
+        "cn": "他成为了医生。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "punya",
+    "phonetic0": "pun-ya",
+    "phonetic1": "pun-ya",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "有（拥有）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya punya buku.",
+        "cn": "我有书。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "pergi",
+    "phonetic0": "per-gi",
+    "phonetic1": "per-gi",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "去"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya pergi ke pasar.",
+        "cn": "我去市场。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "datang",
+    "phonetic0": "da-tang",
+    "phonetic1": "da-tang",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "来"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "TamU datang malam.",
+        "cn": "客人晚上来。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "makan",
+    "phonetic0": "ma-kan",
+    "phonetic1": "ma-kan",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "吃"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Kami makan bersama.",
+        "cn": "我们一起吃饭。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "minum",
+    "phonetic0": "mi-num",
+    "phonetic1": "mi-num",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "喝"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya minum air.",
+        "cn": "我喝水。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "tidur",
+    "phonetic0": "ti-dur",
+    "phonetic1": "ti-dur",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "睡；睡觉"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Anak tidur malam.",
+        "cn": "孩子晚上睡觉。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "lihat",
+    "phonetic0": "li-hat",
+    "phonetic1": "li-hat",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "看"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya lihat film.",
+        "cn": "我看了电影。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "dengar",
+    "phonetic0": "den-gar",
+    "phonetic1": "den-gar",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "听"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Dengar suara itu.",
+        "cn": "听那个声音。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "bicara",
+    "phonetic0": "bi-ca-ra",
+    "phonetic1": "bi-ca-ra",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "说话；交谈"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Dia bicara cepat.",
+        "cn": "他说话很快。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "baca",
+    "phonetic0": "ba-ca",
+    "phonetic1": "ba-ca",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "读；阅读"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya baca buku.",
+        "cn": "我读书。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "tulis",
+    "phonetic0": "tu-lis",
+    "phonetic1": "tu-lis",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "写"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Tulis nama kamu.",
+        "cn": "写下你的名字。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "pikir",
+    "phonetic0": "pi-kir",
+    "phonetic1": "pi-kir",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "想；思考"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya pikir itu benar.",
+        "cn": "我想那是对的。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "mau",
+    "phonetic0": "mau",
+    "phonetic1": "mau",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "想；要"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya mau makan.",
+        "cn": "我想吃东西。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "bisa",
+    "phonetic0": "bi-sa",
+    "phonetic1": "bi-sa",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "能；会"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya bisa baca.",
+        "cn": "我会读。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "harus",
+    "phonetic0": "harus",
+    "phonetic1": "harus",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "必须；应该"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Kamu harus pergi.",
+        "cn": "你必须走了。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "tahu",
+    "phonetic0": "ta-hu",
+    "phonetic1": "ta-hu",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "知道"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya tahu itu.",
+        "cn": "我知道那件事。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "cinta",
+    "phonetic0": "cin-ta",
+    "phonetic1": "cin-ta",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "爱"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya cinta kamu.",
+        "cn": "我爱你。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "kerja",
+    "phonetic0": "ker-ja",
+    "phonetic1": "ker-ja",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "工作"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Ayah kerja di kota.",
+        "cn": "爸爸在城里工作。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "belajar",
+    "phonetic0": "be-la-jar",
+    "phonetic1": "be-la-jar",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "学习"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya belajar bahasa.",
+        "cn": "我学习语言。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "buat",
+    "phonetic0": "bu-at",
+    "phonetic1": "bu-at",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "做；制作"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Buat kopi untuk saya.",
+        "cn": "给我做杯咖啡。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "beri",
+    "phonetic0": "be-ri",
+    "phonetic1": "be-ri",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "给"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Beri saya air.",
+        "cn": "给我水。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "ambil",
+    "phonetic0": "am-bil",
+    "phonetic1": "am-bil",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "拿；取"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Ambil buku itu.",
+        "cn": "拿那本书。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "pilih",
+    "phonetic0": "pi-lih",
+    "phonetic1": "pi-lih",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "选择"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Pilih yang bagus.",
+        "cn": "选好看的。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "jual",
+    "phonetic0": "ja-ul",
+    "phonetic1": "ja-ul",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "卖"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Dia jual buah.",
+        "cn": "他卖水果。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "beli",
+    "phonetic0": "be-li",
+    "phonetic1": "be-li",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "买"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya beli roti.",
+        "cn": "我买面包。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "buka",
+    "phonetic0": "bu-ka",
+    "phonetic1": "bu-ka",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "打开"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Buka pintu.",
+        "cn": "开门。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "tutup",
+    "phonetic0": "tu-tup",
+    "phonetic1": "tu-tup",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "关闭"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Tutup jendela.",
+        "cn": "关窗。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "mulai",
+    "phonetic0": "mu-lai",
+    "phonetic1": "mu-lai",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "开始"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Mulai hari ini.",
+        "cn": "从今天开始。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "selesai",
+    "phonetic0": "se-le-sai",
+    "phonetic1": "se-le-sai",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "完成；结束"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Kerja sudah selesai.",
+        "cn": "工作已完成。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "lupa",
+    "phonetic0": "lu-pa",
+    "phonetic1": "lu-pa",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "忘记"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya lupa nama.",
+        "cn": "我忘了名字。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "ingat",
+    "phonetic0": "in-gat",
+    "phonetic1": "in-gat",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "记得"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya ingat kamu.",
+        "cn": "我记得你。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "tolong",
+    "phonetic0": "to-long",
+    "phonetic1": "to-long",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "帮助；请"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Tolong saya!",
+        "cn": "请帮帮我！"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "cari",
+    "phonetic0": "ca-ri",
+    "phonetic1": "ca-ri",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "找；寻找"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya cari buku.",
+        "cn": "我找书。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "panggil",
+    "phonetic0": "pang-gil",
+    "phonetic1": "pang-gil",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "叫；称呼"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Panggil dia!",
+        "cn": "叫他！"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "mengerti",
+    "phonetic0": "meng-er-ti",
+    "phonetic1": "meng-er-ti",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "懂；明白"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya mengerti.",
+        "cn": "我明白了。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "jawab",
+    "phonetic0": "ja-wab",
+    "phonetic1": "ja-wab",
+    "trans": [
+      {
+        "pos": "v",
+        "cn": "回答"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Jawab pertanyaan.",
+        "cn": "回答问题。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "sudah",
+    "phonetic0": "su-dah",
+    "phonetic1": "su-dah",
+    "trans": [
+      {
+        "pos": "adv",
+        "cn": "已经"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya sudah makan.",
+        "cn": "我已经吃了。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "akan",
+    "phonetic0": "a-kan",
+    "phonetic1": "a-kan",
+    "trans": [
+      {
+        "pos": "adv",
+        "cn": "将；会"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya akan pergi.",
+        "cn": "我将要去。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "sedang",
+    "phonetic0": "se-dang",
+    "phonetic1": "se-dang",
+    "trans": [
+      {
+        "pos": "adv",
+        "cn": "正在"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya sedang makan.",
+        "cn": "我正在吃饭。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "pernah",
+    "phonetic0": "per-nah",
+    "phonetic1": "per-nah",
+    "trans": [
+      {
+        "pos": "adv",
+        "cn": "曾经"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya pernah ke sana.",
+        "cn": "我曾去过那里。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "belum",
+    "phonetic0": "be-lum",
+    "phonetic1": "be-lum",
+    "trans": [
+      {
+        "pos": "adv",
+        "cn": "还没有"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya belum makan.",
+        "cn": "我还没吃。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "lagi",
+    "phonetic0": "la-gi",
+    "phonetic1": "la-gi",
+    "trans": [
+      {
+        "pos": "adv",
+        "cn": "再；又；正在"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Makan lagi.",
+        "cn": "再吃一点。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "selalu",
+    "phonetic0": "sel-a-lu",
+    "phonetic1": "sel-a-lu",
+    "trans": [
+      {
+        "pos": "adv",
+        "cn": "总是"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya selalu pagi.",
+        "cn": "我总是很早。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "sering",
+    "phonetic0": "se-ring",
+    "phonetic1": "se-ring",
+    "trans": [
+      {
+        "pos": "adv",
+        "cn": "经常"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya sering ke sini.",
+        "cn": "我经常来这里。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "kadang",
+    "phonetic0": "ka-dang",
+    "phonetic1": "ka-dang",
+    "trans": [
+      {
+        "pos": "adv",
+        "cn": "有时"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Kadang saya tidur.",
+        "cn": "有时我睡觉。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "orang",
+    "phonetic0": "o-rang",
+    "phonetic1": "o-rang",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "人"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Orang itu teman.",
+        "cn": "那个人是朋友。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "anak",
+    "phonetic0": "a-nak",
+    "phonetic1": "a-nak",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "孩子"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Anak kecil tidur.",
+        "cn": "小孩睡着了。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "ibu",
+    "phonetic0": "i-bu",
+    "phonetic1": "i-bu",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "妈妈；母亲"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Ibu masak di dapur.",
+        "cn": "妈妈在厨房做饭。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "ayah",
+    "phonetic0": "a-yah",
+    "phonetic1": "a-yah",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "爸爸；父亲"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Ayah kerja pagi.",
+        "cn": "爸爸早上工作。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "teman",
+    "phonetic0": "te-man",
+    "phonetic1": "te-man",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "朋友"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Dia teman saya.",
+        "cn": "他是我的朋友。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "rumah",
+    "phonetic0": "ru-mah",
+    "phonetic1": "ru-mah",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "家；房子"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Rumah saya besar.",
+        "cn": "我的房子很大。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "sekolah",
+    "phonetic0": "se-ko-lah",
+    "phonetic1": "se-ko-lah",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "学校"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Anak pergi ke sekolah.",
+        "cn": "孩子去学校。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "kota",
+    "phonetic0": "ko-ta",
+    "phonetic1": "ko-ta",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "城市"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Kota ini indah.",
+        "cn": "这座城市很美。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "desa",
+    "phonetic0": "de-sa",
+    "phonetic1": "de-sa",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "村庄"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Dia tinggal di desa.",
+        "cn": "他住在村里。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "negara",
+    "phonetic0": "ne-ga-ra",
+    "phonetic1": "ne-ga-ra",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "国家"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Indonesia negara besar.",
+        "cn": "印尼是个大国。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "dunia",
+    "phonetic0": "du-nia",
+    "phonetic1": "du-nia",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "世界"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Dunia sangat luas.",
+        "cn": "世界很广阔。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "air",
+    "phonetic0": "a-ir",
+    "phonetic1": "a-ir",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "水"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Minum air putih.",
+        "cn": "喝白开水。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "makanan",
+    "phonetic0": "ma-kan-an",
+    "phonetic1": "ma-kan-an",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "食物"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Makanan ini enak.",
+        "cn": "这食物很好吃。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "nasi",
+    "phonetic0": "na-si",
+    "phonetic1": "na-si",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "米饭"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya makan nasi.",
+        "cn": "我吃米饭。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "buku",
+    "phonetic0": "bu-ku",
+    "phonetic1": "bu-ku",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "书"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Baca buku setiap hari.",
+        "cn": "每天读书。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "nama",
+    "phonetic0": "na-ma",
+    "phonetic1": "na-ma",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "名字"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Nama saya Budi.",
+        "cn": "我的名字是布迪。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "hari",
+    "phonetic0": "ha-ri",
+    "phonetic1": "ha-ri",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "天；日子"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Hari ini Senin.",
+        "cn": "今天是周一。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "waktu",
+    "phonetic0": "wah-tu",
+    "phonetic1": "wah-tu",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "时间"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Waktu makan siang.",
+        "cn": "午饭时间。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "malam",
+    "phonetic0": "ma-lam",
+    "phonetic1": "ma-lam",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "夜；晚上"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Malam hari sunyi.",
+        "cn": "夜里很安静。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "pagi",
+    "phonetic0": "pa-gi",
+    "phonetic1": "pa-gi",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "早上"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Pagi hari segar.",
+        "cn": "早晨很清新。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "tahun",
+    "phonetic0": "tahun",
+    "phonetic1": "tahun",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "年"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Dua tahun lalu.",
+        "cn": "两年前。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "bahasa",
+    "phonetic0": "ba-ha-sa",
+    "phonetic1": "ba-ha-sa",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "语言"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Belajar bahasa Indonesia.",
+        "cn": "学习印尼语。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "kata",
+    "phonetic0": "ka-ta",
+    "phonetic1": "ka-ta",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "词；话"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Kata baru hari ini.",
+        "cn": "今天的新词。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "uang",
+    "phonetic0": "u-ang",
+    "phonetic1": "u-ang",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "钱"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Saya punya uang.",
+        "cn": "我有钱。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "pintu",
+    "phonetic0": "pin-tu",
+    "phonetic1": "pin-tu",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "门"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Buka pintu rumah.",
+        "cn": "打开家门。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "jendela",
+    "phonetic0": "jen-de-la",
+    "phonetic1": "jen-de-la",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "窗户"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Tutup jendela.",
+        "cn": "关上窗户。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "kursi",
+    "phonetic0": "kur-si",
+    "phonetic1": "kur-si",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "椅子"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Duduk di kursi.",
+        "cn": "坐在椅子上。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "meja",
+    "phonetic0": "me-ja",
+    "phonetic1": "me-ja",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "桌子"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Buku di atas meja.",
+        "cn": "书在桌子上。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "jalan",
+    "phonetic0": "ja-lan",
+    "phonetic1": "ja-lan",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "路；街道"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Jalan ke sekolah.",
+        "cn": "去学校的路。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "mobil",
+    "phonetic0": "mo-bil",
+    "phonetic1": "mo-bil",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "汽车"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Mobil baru ayah.",
+        "cn": "爸爸的新车。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "pohon",
+    "phonetic0": "po-hon",
+    "phonetic1": "po-hon",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "树"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Pohon di halaman.",
+        "cn": "院子里的树。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "bunga",
+    "phonetic0": "bung-a",
+    "phonetic1": "bung-a",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "花"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Bunga merah indah.",
+        "cn": "红花很美。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "hujan",
+    "phonetic0": "hu-jan",
+    "phonetic1": "hu-jan",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "雨"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Hujan turun deras.",
+        "cn": "雨下得很大。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "matahari",
+    "phonetic0": "ma-ta-ha-ri",
+    "phonetic1": "ma-ta-ha-ri",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "太阳"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Matahari terbit pagi.",
+        "cn": "太阳早上升起。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "kucing",
+    "phonetic0": "ku-cing",
+    "phonetic1": "ku-cing",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "猫"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Kucing itu lucu.",
+        "cn": "那只猫很可爱。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "anjing",
+    "phonetic0": "an-jing",
+    "phonetic1": "an-jing",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "狗"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Anjing peliharaan saya.",
+        "cn": "我的宠物狗。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "ikan",
+    "phonetic0": "i-kan",
+    "phonetic1": "i-kan",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "鱼"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Ikan di sungai.",
+        "cn": "河里的鱼。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "burung",
+    "phonetic0": "bu-rung",
+    "phonetic1": "bu-rung",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "鸟"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Burung terbang tinggi.",
+        "cn": "鸟飞得高。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "telur",
+    "phonetic0": "te-lur",
+    "phonetic1": "te-lur",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "蛋"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Makan telur setiap hari.",
+        "cn": "每天吃蛋。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "buah",
+    "phonetic0": "bu-ah",
+    "phonetic1": "bu-ah",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "水果"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Buah segar enak.",
+        "cn": "新鲜水果好吃。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "kopi",
+    "phonetic0": "ko-pi",
+    "phonetic1": "ko-pi",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "咖啡"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Minum kopi pagi.",
+        "cn": "早上喝咖啡。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "teh",
+    "phonetic0": "teh",
+    "phonetic1": "teh",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "茶"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Teh hangat enak.",
+        "cn": "热茶好喝。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "gula",
+    "phonetic0": "gu-la",
+    "phonetic1": "gu-la",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "糖"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Kurang gula.",
+        "cn": "少放糖。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "garam",
+    "phonetic0": "ga-ram",
+    "phonetic1": "ga-ram",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "盐"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Tambah garam.",
+        "cn": "加点盐。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "beras",
+    "phonetic0": "be-ras",
+    "phonetic1": "be-ras",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "米（未煮）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Beli beras di pasar.",
+        "cn": "在市场买米。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "roti",
+    "phonetic0": "ro-ti",
+    "phonetic1": "ro-ti",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "面包"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Makan roti pagi.",
+        "cn": "早上吃面包。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "susu",
+    "phonetic0": "su-su",
+    "phonetic1": "su-su",
+    "trans": [
+      {
+        "pos": "n",
+        "cn": "牛奶"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Minum susu hangat.",
+        "cn": "喝热牛奶。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "satu",
+    "phonetic0": "sa-tu",
+    "phonetic1": "sa-tu",
+    "trans": [
+      {
+        "pos": "num",
+        "cn": "一"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Satu buku.",
+        "cn": "一本书。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "dua",
+    "phonetic0": "du-a",
+    "phonetic1": "du-a",
+    "trans": [
+      {
+        "pos": "num",
+        "cn": "二"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Dua anak.",
+        "cn": "两个孩子。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "tiga",
+    "phonetic0": "ti-ga",
+    "phonetic1": "ti-ga",
+    "trans": [
+      {
+        "pos": "num",
+        "cn": "三"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Tiga kursi.",
+        "cn": "三把椅子。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "empat",
+    "phonetic0": "em-pat",
+    "phonetic1": "em-pat",
+    "trans": [
+      {
+        "pos": "num",
+        "cn": "四"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Empat hari.",
+        "cn": "四天。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "lima",
+    "phonetic0": "li-ma",
+    "phonetic1": "li-ma",
+    "trans": [
+      {
+        "pos": "num",
+        "cn": "五"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Lima buku.",
+        "cn": "五本书。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "enam",
+    "phonetic0": "e-nam",
+    "phonetic1": "e-nam",
+    "trans": [
+      {
+        "pos": "num",
+        "cn": "六"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Enam orang.",
+        "cn": "六个人。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "tujuh",
+    "phonetic0": "tu-juh",
+    "phonetic1": "tu-juh",
+    "trans": [
+      {
+        "pos": "num",
+        "cn": "七"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Tujuh hari.",
+        "cn": "七天。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "delapan",
+    "phonetic0": "de-la-pan",
+    "phonetic1": "de-la-pan",
+    "trans": [
+      {
+        "pos": "num",
+        "cn": "八"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Delapan kursi.",
+        "cn": "八把椅子。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "sembilan",
+    "phonetic0": "sem-bi-lan",
+    "phonetic1": "sem-bi-lan",
+    "trans": [
+      {
+        "pos": "num",
+        "cn": "九"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Sembilan buku.",
+        "cn": "九本书。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "sepuluh",
+    "phonetic0": "se-pu-luh",
+    "phonetic1": "se-pu-luh",
+    "trans": [
+      {
+        "pos": "num",
+        "cn": "十"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Sepuluh orang.",
+        "cn": "十个人。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "seratus",
+    "phonetic0": "se-ra-tus",
+    "phonetic1": "se-ra-tus",
+    "trans": [
+      {
+        "pos": "num",
+        "cn": "一百"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Seratus ribu.",
+        "cn": "十万。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "ribu",
+    "phonetic0": "ri-bu",
+    "phonetic1": "ri-bu",
+    "trans": [
+      {
+        "pos": "num",
+        "cn": "千"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Seribu orang.",
+        "cn": "一千人。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "besar",
+    "phonetic0": "be-sar",
+    "phonetic1": "be-sar",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "大的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Rumah besar.",
+        "cn": "大房子。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "kecil",
+    "phonetic0": "ke-cil",
+    "phonetic1": "ke-cil",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "小的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Anak kecil.",
+        "cn": "小孩。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "panjang",
+    "phonetic0": "pan-jang",
+    "phonetic1": "pan-jang",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "长的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Jalan panjang.",
+        "cn": "长长的路。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "tinggi",
+    "phonetic0": "ting-gi",
+    "phonetic1": "ting-gi",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "高的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Pohon tinggi.",
+        "cn": "高树。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "baru",
+    "phonetic0": "ba-ru",
+    "phonetic1": "ba-ru",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "新的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Buku baru.",
+        "cn": "新书。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "lama",
+    "phonetic0": "la-ma",
+    "phonetic1": "la-ma",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "旧的；久的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Sudah lama.",
+        "cn": "已经很久了。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "baik",
+    "phonetic0": "ba-ik",
+    "phonetic1": "ba-ik",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "好的；善良的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Orang baik.",
+        "cn": "善良的人。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "buruk",
+    "phonetic0": "bu-ruk",
+    "phonetic1": "bu-ruk",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "坏的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Cuaca buruk.",
+        "cn": "天气糟糕。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "benar",
+    "phonetic0": "be-nar",
+    "phonetic1": "be-nar",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "对的；真的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Jawabannya benar.",
+        "cn": "答案是对的。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "salah",
+    "phonetic0": "sa-lah",
+    "phonetic1": "sa-lah",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "错的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Ini salah.",
+        "cn": "这是错的。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "putih",
+    "phonetic0": "pu-tih",
+    "phonetic1": "pu-tih",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "白色的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Baju putih.",
+        "cn": "白衣服。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "hitam",
+    "phonetic0": "hi-tam",
+    "phonetic1": "hi-tam",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "黑色的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Kucing hitam.",
+        "cn": "黑猫。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "merah",
+    "phonetic0": "me-rah",
+    "phonetic1": "me-rah",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "红色的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Bunga merah.",
+        "cn": "红花。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "biru",
+    "phonetic0": "bi-ru",
+    "phonetic1": "bi-ru",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "蓝色的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Langit biru.",
+        "cn": "蓝天。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "hijau",
+    "phonetic0": "hi-jau",
+    "phonetic1": "hi-jau",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "绿色的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Daun hijau.",
+        "cn": "绿叶。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "panas",
+    "phonetic0": "pa-nas",
+    "phonetic1": "pa-nas",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "热的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": " cuaca panas.",
+        "cn": "天气热。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "dingin",
+    "phonetic0": "ding-in",
+    "phonetic1": "ding-in",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "冷的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Air dingin.",
+        "cn": "冷水。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "manis",
+    "phonetic0": "ma-nis",
+    "phonetic1": "ma-nis",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "甜的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Gula manis.",
+        "cn": "糖是甜的。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "murah",
+    "phonetic0": "mu-rah",
+    "phonetic1": "mu-rah",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "便宜的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Makanan murah.",
+        "cn": "食物便宜。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "mahal",
+    "phonetic0": "ma-hal",
+    "phonetic1": "ma-hal",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "贵的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Mobil mahal.",
+        "cn": "汽车很贵。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "mudah",
+    "phonetic0": "mu-dah",
+    "phonetic1": "mu-dah",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "容易的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Soal mudah.",
+        "cn": "题目容易。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "susah",
+    "phonetic0": "su-sah",
+    "phonetic1": "su-sah",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "难的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Soal susah.",
+        "cn": "题目难。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "cepat",
+    "phonetic0": "ce-pat",
+    "phonetic1": "ce-pat",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "快的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Lari cepat.",
+        "cn": "跑得快。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "lambat",
+    "phonetic0": "lam-bat",
+    "phonetic1": "lam-bat",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "慢的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Jalan lambat.",
+        "cn": "走得慢。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "banyak",
+    "phonetic0": "ba-nyak",
+    "phonetic1": "ba-nyak",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "多的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Banyak orang.",
+        "cn": "很多人。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "sedikit",
+    "phonetic0": "se-di-kit",
+    "phonetic1": "se-di-kit",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "少的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Sedikit air.",
+        "cn": "一点水。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "bersih",
+    "phonetic0": "ber-sih",
+    "phonetic1": "ber-sih",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "干净的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Rumah bersih.",
+        "cn": "干净的房子。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "sehat",
+    "phonetic0": "se-hat",
+    "phonetic1": "se-hat",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "健康的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Badan sehat.",
+        "cn": "身体健康。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "sakit",
+    "phonetic0": "sa-kit",
+    "phonetic1": "sa-kit",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "病的；痛的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Kepala sakit.",
+        "cn": "头痛。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "cantik",
+    "phonetic0": "can-tik",
+    "phonetic1": "can-tik",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "漂亮的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Gadis cantik.",
+        "cn": "漂亮的女孩。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "sama",
+    "phonetic0": "sa-ma",
+    "phonetic1": "sa-ma",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "相同的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Kami sama.",
+        "cn": "我们一样。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "berbeda",
+    "phonetic0": "ber-be-da",
+    "phonetic1": "ber-be-da",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "不同的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Rasa berbeda.",
+        "cn": "味道不同。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "dekat",
+    "phonetic0": "de-kat",
+    "phonetic1": "de-kat",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "近的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Sekolah dekat.",
+        "cn": "学校很近。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "jauh",
+    "phonetic0": "ja-uh",
+    "phonetic1": "ja-uh",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "远的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Rumah jauh.",
+        "cn": "家很远。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "muda",
+    "phonetic0": "mu-da",
+    "phonetic1": "mu-da",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "年轻的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Orang muda.",
+        "cn": "年轻人。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "tua",
+    "phonetic0": "tu-a",
+    "phonetic1": "tu-a",
+    "trans": [
+      {
+        "pos": "adj",
+        "cn": "老的；旧的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Kakek sudah tua.",
+        "cn": "爷爷已经老了。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "terima kasih",
+    "phonetic0": "te-ri-ma ka-sih",
+    "phonetic1": "te-ri-ma ka-sih",
+    "trans": [
+      {
+        "pos": "phrase",
+        "cn": "谢谢"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Terima kasih atas bantuan.",
+        "cn": "谢谢你的帮助。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "maaf",
+    "phonetic0": "ma-af",
+    "phonetic1": "ma-af",
+    "trans": [
+      {
+        "pos": "phrase",
+        "cn": "对不起；抱歉"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Maaf, saya telat.",
+        "cn": "抱歉，我迟到了。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "selamat pagi",
+    "phonetic0": "se-la-mat pa-gi",
+    "phonetic1": "se-la-mat pa-gi",
+    "trans": [
+      {
+        "pos": "phrase",
+        "cn": "早上好"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Selamat pagi semuanya.",
+        "cn": "大家早上好。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "selamat malam",
+    "phonetic0": "se-la-mat ma-lam",
+    "phonetic1": "se-la-mat ma-lam",
+    "trans": [
+      {
+        "pos": "phrase",
+        "cn": "晚安；晚上好"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Selamat malam, tidur.",
+        "cn": "晚安，睡觉吧。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "apa kabar",
+    "phonetic0": "a-pa ka-bar",
+    "phonetic1": "a-pa ka-bar",
+    "trans": [
+      {
+        "pos": "phrase",
+        "cn": "你好吗"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Apa kabar hari ini?",
+        "cn": "今天好吗？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "sampai jumpa",
+    "phonetic0": "sam-pai ju-mpa",
+    "phonetic1": "sam-pai ju-mpa",
+    "trans": [
+      {
+        "pos": "phrase",
+        "cn": "再见"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Sampai jumpa besok.",
+        "cn": "明天见。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "permisi",
+    "phonetic0": "per-mi-si",
+    "phonetic1": "per-mi-si",
+    "trans": [
+      {
+        "pos": "phrase",
+        "cn": "打扰了；借过"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Permisi, saya lewat.",
+        "cn": "借过，我过一下。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  }
+]
