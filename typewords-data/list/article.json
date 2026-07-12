@@ -12,6 +12,9 @@
     "url": "indonesian_reader_u1.json",
     "length": 10,
     "translateLanguage": "zh-CN",
-    "language": "id"
+    "language": "id",
+    "type": "article",
+    "version": 1,
+    "enName": "indonesian_reader_u1"
   }
 ]
